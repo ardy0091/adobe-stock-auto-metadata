@@ -1,0 +1,1 @@
+# adobe-stock-auto-metadata
